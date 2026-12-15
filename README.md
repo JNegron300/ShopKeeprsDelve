@@ -4,7 +4,7 @@ A first-person game where you fight through dungeons for loot and sell it in you
 
 ## How to play
 
-1. Open the **Releases** section of this page and download `ShopkeepsDelve-Windows-v0.1.zip`.
+1. Open the **Releases** section of this page and download `ShopkeepsDelve-Windows-v0.3.zip`.
 2. Unzip the whole folder somewhere that isn't inside "Program Files".
 3. Double-click `SD.exe`.
 
